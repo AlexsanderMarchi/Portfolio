@@ -1,0 +1,11 @@
+/* v1.0 usava `font-family: fantasy`, que no Linux cai numa fonte de símbolos (Dingbats).
+   Impact é o que o fantasy resolvia no Windows; Anton (Google Fonts) é o equivalente para os demais sistemas. */
+:root {
+    --v1-display-font: Impact, "Anton", "Arial Narrow", sans-serif;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
